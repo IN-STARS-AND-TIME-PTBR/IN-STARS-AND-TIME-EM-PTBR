@@ -18,15 +18,15 @@ Este repositório tem como objetivo disponibilizar a **tradução completa do jo
 
 > 100% CAP 1
 > 
-> 76% CAP 2
+> 65% CAP 2
 > 
-> 30% CAP 3
+> 20% CAP 3
 > 
 > 10% CAP 4
 > 
 > 20% CAP 5
 > 
-> 40% CAP 6
+> 0% CAP 6
 
 ##  O progresso será atualizado conforme novidades da tradução surgirem.
 
