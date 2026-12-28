@@ -43,8 +43,6 @@ Este repositório tem como objetivo disponibilizar a **tradução completa do jo
 > **Gosthy** 
 > 
 > **Hyde**
-> 
-> **bodoes**
 >
 > **teriermon404**
 > 
