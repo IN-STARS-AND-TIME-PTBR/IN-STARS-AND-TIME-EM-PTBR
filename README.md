@@ -18,7 +18,7 @@ Este repositório tem como objetivo disponibilizar a **tradução completa do jo
 
 > 100% CAP 1
 > 
-> 65% CAP 2
+> 100% CAP 2
 > 
 > 20% CAP 3
 > 
